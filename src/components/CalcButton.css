@@ -1,0 +1,24 @@
+.btn {
+  padding: 12px;
+  font-size: 1.2rem;
+}
+
+.btn-number {
+  background: #0f172a;
+  color: aliceblue;
+}
+
+.btn-operator {
+  background: #1e293b;
+  color: #38bdf8;
+}
+
+.btn-equal {
+  background: #38bdf8;
+  color: black;
+}
+
+.btn-reset {
+  background: #ef4444;
+  color: white;
+}

@@ -1,0 +1,39 @@
+/* Base del botón */
+.btn {
+  padding: 12px 18px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+/* Variante para agregar nota */
+.btn-add {
+  background: #38bdf8;
+  color: black;
+}
+
+.btn-add:hover {
+  background: #0ea5e9;
+}
+
+/* Variante para eliminar */
+.btn-delete {
+  background: #ef4444;
+  color: white;
+}
+
+.btn-delete:hover {
+  background: #dc2626;
+}
+
+/* Variante neutra */
+.btn-secondary {
+  background: #1e293b;
+  color: aliceblue;
+}
+
+.btn-secondary:hover {
+  background: #0f172a;
+}

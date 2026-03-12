@@ -1,0 +1,63 @@
+/* Contenedor principal de la página */
+.notes-page {
+  display: flex;
+  justify-content: center;
+  margin-top: 40px;
+}
+
+/* Sección de notas */
+.notes-container {
+  background: #0f172a;
+  padding: 24px;
+  border-radius: 12px;
+  width: 400px;
+  color: aliceblue;
+}
+
+/* Título */
+.notes-title {
+  margin-bottom: 16px;
+  font-size: 1.8rem;
+}
+
+/* Zona de input */
+.notes-input-container {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+/* Input de nota */
+.notes-input {
+  flex: 1;
+  padding: 10px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+  background: #1e293b;
+  color: aliceblue;
+}
+
+.notes-input::placeholder {
+  color: #94a3b8;
+}
+
+/* Lista de notas */
+.notes-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Item de nota */
+.note-item {
+  background: #1e293b;
+  padding: 12px 16px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  transition: 0.2s ease;
+}
+
+.note-item:hover {
+  background: #334155;
+}
